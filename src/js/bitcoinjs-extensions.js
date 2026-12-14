@@ -194,6 +194,21 @@ libs.bitcoin.networks.dogecointestnet = {
   wif: 0xf1
 };
 
+// Triangles (TRI) - proof-of-stake, no SegWit.
+// Parameters from the source tree: base58.h (PUBKEY_ADDRESS 65, SCRIPT_ADDRESS 28,
+// WIF 128+65=193), main.cpp (message header). bip32 bytes are the standard
+// 0488B21E/0488ADE4 because the chain defines none of its own.
+libs.bitcoin.networks.triangles = {
+  messagePrefix: '\x18Triangles Signed Message:\n',
+  bip32: {
+    public: 0x0488b21e,
+    private: 0x0488ade4
+  },
+  pubKeyHash: 0x41,
+  scriptHash: 0x1c,
+  wif: 0xc1
+};
+
 libs.bitcoin.networks.denarius = {
   messagePrefix: '\x19Denarius Signed Message:\n',
   bip32: {

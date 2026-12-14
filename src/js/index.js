@@ -2680,6 +2680,13 @@
             },
         },
         {
+            name: "TRI - Triangles",
+            onSelect: function() {
+                network = libs.bitcoin.networks.triangles;
+                setHdCoin(2223);
+            },
+        },
+        {
             name: "DOGEt - Dogecoin Testnet",
             onSelect: function() {
                 network = libs.bitcoin.networks.dogecointestnet;
