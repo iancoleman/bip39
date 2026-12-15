@@ -199,7 +199,7 @@ libs.bitcoin.networks.dogecointestnet = {
 // WIF 128+65=193), main.cpp (message header). bip32 bytes are the standard
 // 0488B21E/0488ADE4 because the chain defines none of its own.
 libs.bitcoin.networks.triangles = {
-  messagePrefix: '\x18Triangles Signed Message:\n',
+  messagePrefix: '\x1aTriangles Signed Message:\n',
   bip32: {
     public: 0x0488b21e,
     private: 0x0488ade4
