@@ -548,6 +548,18 @@ libs.bitcoin.networks.bitcore = {
   wif: 0x80,
 };
 
+libs.bitcoin.networks.bitvault = {
+  messagePrefix: '\x19BitVault Signed Message:\n',
+  bech32: 'bv',
+  bip32: {
+    public: 0x0488B21E,
+    private: 0x0488ADE4,
+  },
+  pubKeyHash: 0x32,
+  scriptHash: 0x6E,
+  wif: 0xB0,
+};
+
 libs.bitcoin.networks.bitsend = {
   messagePrefix: '\x18Bitsend Signed Message:\n',
   bip32: {
