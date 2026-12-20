@@ -2517,6 +2517,13 @@
             },
         },
         {
+            name: "BVT - BitVault",
+            onSelect: function() {
+                network = libs.bitcoin.networks.bitvault;
+                setHdCoin(2702);
+            },
+        },
+        {
             name: "CCN - Cannacoin",
             onSelect: function() {
                 network = libs.bitcoin.networks.cannacoin;
